@@ -1,11 +1,11 @@
 {
-  "version": "2.1.0",
-  "notes": "المايك: 15 صوتًا، عزل ضوضاء، Gain، إيقافه للعبة وحدها، وسماع صوتك. وGain للأصوات.",
-  "pub_date": "2026-12-27T20:28:00Z",
+  "version": "2.1.1",
+  "notes": "إصلاح سماع صوتك: يختار البرنامج مايك السماعة الحقيقي بدل مايك Sonar، ويعرض اسمه، وينبهك إذا كان صامتًا.",
+  "pub_date": "2026-12-27T21:09:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRUtCRlEyb21qR294VHI0bmVkc3UxVWsyT3UyOERjTzhvcTYzcFV3T01VazljMVl2UWRtdDZtUW5GOE55U0pSUi9uMmhLTSs3OXc2eG1jOFFFeWpqUjhieHdVT3MvcXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAzMjgwCWZpbGU6S2hhdHdhLTIuMS4wLXNldHVwLmV4ZQpiV1hKVHRTbVVRZWRIbkNjbk5vMTR4VVVXbEVXQ3g4Uy8yT3lTeGd4L0l0YVplNktLNWhlN2dQZmxRWkZRRjh5c1A4QkVxUSs4Ky9kSi9wVWQwaWREZz09Cg==",
-      "url": "https://raw.githubusercontent.com/khaledshuala/khatwa-releases/main/Khatwa-2.1.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRUtCRlEyb21qR3RBa3FpSFVQemNNTC9vakxIWW5YRm4zbG8zcExQMzZ2b2h5cU84aG0weEp4bmI1OTZFc2VoQTdSOWpJRzNFbld4M0gwVzJhVm9zNTgxRk5jdFNXc2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDA1NzY4CWZpbGU6S2hhdHdhLTIuMS4xLXNldHVwLmV4ZQpKTlREWXhlNjRjZWRJZ1lDcGtCY3VNK1JpdEhEbUViampJdUFXaHJha2tRTEdpNGgvRnE4TW1Sblp3V0w5R3VRbUg4djBKVkdpUTNsVWdYY292S0NEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/khaledshuala/khatwa-releases/main/Khatwa-2.1.1-setup.exe"
     }
   }
 }
