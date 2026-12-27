@@ -1,11 +1,11 @@
 {
-  "version": "2.0.1",
-  "notes": "إصلاح: المثبّت يعيد مكوّن الإكولايزر إذا كان ناقصًا، وزر «أصلحه» داخل البرنامج. محيطي 3D صار مفتاحًا يعمل فوق أي وضع. الريموت يعمل حتى مع راوترين في البيت.",
-  "pub_date": "2026-12-27T19:12:49Z",
+  "version": "2.0.2",
+  "notes": "زر «أوقفها» يوقف طبقة 3D الثانية في ويندوز، والتعرف على سماعة Arctis تلقائيًا لتصحيح صوتها.",
+  "pub_date": "2026-12-27T19:38:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRUtCRlEyb21qR3BkMDNjbUdGc3NPenhuNFI4T3kxcUhqalgvekJIMWhqTGpLbnZ0N0ZBZ1Y0WlRMVEhJYjhOcnZ1eFFZaWpveWJFQ04zc3Q2VXVGNEVOUmR4a2ZhYkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk4NzY4CWZpbGU6S2hhdHdhLTIuMC4xLXNldHVwLmV4ZQorVThXWFYxMEU5dDljWXhuRTVuc1ljRklkU3MrYW1OSzBQN2VqdmFHeHNmWW1qdXJzY2dSdjFOUUxnSW54MFN4SHhWeWR0WmdsZnFTTDdmVXBpeGxBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/khaledshuala/khatwa-releases/main/Khatwa-2.0.1-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRUtCRlEyb21qR3RLSmtHK0p2RHR5ZVBZSHhUN1BseDAyS3RueVl5L1Rtb2tOMzFiRlNGY2FZaGZZcUFnK05ndHlienllY25BUXlONkIxalRpNkRGN3RSanlDUk9idEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAwMzIwCWZpbGU6S2hhdHdhLTIuMC4yLXNldHVwLmV4ZQpRYnZWYjFpeXcraE16UGU5TDRNOXdLQzEzWm1heGtlK1JTaCtOVzI5THZFL1dFd2h1S3ludlRxcElHVUwyRUNzcmNnQTJlMzVISGFZcDNuaThqTExBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/khaledshuala/khatwa-releases/main/Khatwa-2.0.2-setup.exe"
     }
   }
 }
