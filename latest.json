@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0",
-  "notes": "إكولايزر ثابت، صوت ومخرج لكل برنامج، وضع 3D، وريموت للهاتف.",
-  "pub_date": "2026-12-27T18:46:44Z",
+  "version": "2.0.1",
+  "notes": "إصلاح: المثبّت يعيد مكوّن الإكولايزر إذا كان ناقصًا، وزر «أصلحه» داخل البرنامج. محيطي 3D صار مفتاحًا يعمل فوق أي وضع. الريموت يعمل حتى مع راوترين في البيت.",
+  "pub_date": "2026-12-27T19:12:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRUtCRlEyb21qR3ZMVWVzSGpIWVNJa2VrRUhDQlV2NytwZyt1UnNQRE82MExNczMrcStPZmh0TWZGOWdxMzhIRlBCU2txcUtyWUlaSDk5VjF4NXdjM3IxMzhhN2ZkVHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk3MjA0CWZpbGU6S2hhdHdhLTIuMC4wLXNldHVwLmV4ZQpkSTh5cHVpTDZzMmkzRmhmbTdvZ0RDUllwYllpZlNZR2RHS052eC9IS0lHSTIxTklORU43QkNpdndkUnVUNWtncVdHRGtHbVBGRWliNWpzY1BGdTVBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/khaledshuala/khatwa-releases/main/Khatwa-2.0.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRUtCRlEyb21qR3BkMDNjbUdGc3NPenhuNFI4T3kxcUhqalgvekJIMWhqTGpLbnZ0N0ZBZ1Y0WlRMVEhJYjhOcnZ1eFFZaWpveWJFQ04zc3Q2VXVGNEVOUmR4a2ZhYkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk4NzY4CWZpbGU6S2hhdHdhLTIuMC4xLXNldHVwLmV4ZQorVThXWFYxMEU5dDljWXhuRTVuc1ljRklkU3MrYW1OSzBQN2VqdmFHeHNmWW1qdXJzY2dSdjFOUUxnSW54MFN4SHhWeWR0WmdsZnFTTDdmVXBpeGxBQT09Cg==",
+      "url": "https://raw.githubusercontent.com/khaledshuala/khatwa-releases/main/Khatwa-2.0.1-setup.exe"
     }
   }
 }
